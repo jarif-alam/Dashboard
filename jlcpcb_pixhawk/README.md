@@ -14,4 +14,4 @@ Firmware: same pins and divider ratio (11). The TFTs are turned 90 degrees compa
 
 JLCPCB upload: `Dashboard_Pixhawk_Gerber.zip`; PCB Assembly, top side, `Dashboard_Pixhawk_BOM.csv` + `Dashboard_Pixhawk_CPL.csv` (22 parts). Check the THT parts sit on their holes in the preview.
 
-Rebuild (scripts/): `make_board_pixhawk.py` -> `route3_pix.py` -> `apply3_pix.py` -> `drop_bad_vias.py` -> `fixsilk_auto.py` -> `add_logo_pix.py` -> `bmp_plan_pix.py` -> `bmp_apply_text.py` -> `route_bmp_pix.py` -> `fix_starved.py`. Board geometry is in `pixcfg.py`.
+Rebuild (scripts/): `make_board_pixhawk.py` -> `route3_pix.py` -> `apply3_pix.py` -> `drop_bad_vias.py` -> `fixsilk_auto.py` -> `add_logo_pix.py` -> `bmp_plan_pix.py` -> `bmp_apply_text.py` -> `route_bmp_pix.py` -> `fix_starved.py` -> `add_credits.py`. Board geometry is in `pixcfg.py`.

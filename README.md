@@ -4,7 +4,7 @@
 
 ESP32 board that monitors two 4S packs through an ADS1115, reads hull pressure from a BMP280 and shows everything on two 2.0" ST7789 TFTs.
 
-![v2 top and bottom](docs/v2_fixed_top_bottom.png)
+![v2.1 top and bottom](jlcpcb/Duburi_Dashboard_v2_1_top_bottom.png)
 
 ## Folders
 
@@ -15,7 +15,7 @@ ESP32 board that monitors two 4S packs through an ADS1115, reads hull pressure f
 | `hardware/duburi_dashboard_v1/` | First 2-layer version, kept for comparison |
 | `jlcpcb/` | Files to upload to JLCPCB: Gerber zip, BOM and CPL for SMT parts, full hand-solder BOM |
 | `docs/` | Team logo, v1 review with marked faults, v2 render, 3D viewer (`docs/3d/index.html`) |
-| `scripts/` | Python (KiCad pcbnew API) scripts that place, route, pour and check the board |
+| `scripts/` | Python (KiCad pcbnew API) scripts that place, route, pour and check the board. `add_credits.py` writes "Md. Jarif Alam" and "Supervised by Dr. Khalilur Rahman" under the logo on every version |
 
 ## Ordering at JLCPCB
 

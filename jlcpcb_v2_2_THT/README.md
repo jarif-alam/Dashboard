@@ -24,4 +24,4 @@ Test points TP1–TP4 are just holes, no part.
 - Front logo moved to the middle of the top edge (visible above TFT1).
 - Same changes on v2.1 (`jlcpcb/`).
 
-Rebuild: `make_board_v2_2.py` -> `route3.py` -> `apply3.py` -> `fixsilk3.py` -> `add_logo.py` -> `bmp_plan.py` -> `bmp_apply_text.py` -> `route_bmp.py` -> `fix_starved.py` (all in `scripts/`).
+Rebuild: `make_board_v2_2.py` -> `route3.py` -> `apply3.py` -> `fixsilk3.py` -> `add_logo.py` -> `bmp_plan.py` -> `bmp_apply_text.py` -> `route_bmp.py` -> `fix_starved.py` -> `add_credits.py` (all in `scripts/`).
